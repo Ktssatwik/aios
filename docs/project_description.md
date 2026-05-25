@@ -1,10 +1,10 @@
-﻿# AgentOS - Project Description
+# AIOS - Project Description
 
 ## 1. Project Overview
 
-**AgentOS** is a multi-agent AI desktop automation system that allows users to execute desktop and web tasks using natural language commands.
+**AIOS** is a multi-agent AI desktop automation system that allows users to execute desktop and web tasks using natural language commands.
 
-Instead of users manually opening applications, searching the web, creating notes, drafting emails, or managing workflows, AgentOS interprets intent, routes the task to the correct agent, executes approved tools safely, and shows all actions transparently in the UI.
+Instead of users manually opening applications, searching the web, creating notes, drafting emails, or managing workflows, AIOS interprets intent, routes the task to the correct agent, executes approved tools safely, and shows all actions transparently in the UI.
 
 ### Example User Commands
 - "Open Chrome and search LangChain agents"
@@ -23,7 +23,7 @@ Most desktop assistants are either:
 - unsafe (no permission boundaries), or
 - not integrated with real workflows (email/calendar/cloud).
 
-AgentOS solves this by combining:
+AIOS solves this by combining:
 - **Agentic decision-making** (LLM chooses tools/agent based on intent),
 - **Safety controls** (whitelists + confirmations + permissions),
 - **Execution transparency** (live logs + history), and
@@ -345,7 +345,7 @@ FastAPI posts JSON payload to n8n webhook for external actions.
 
 ## 17. Success Criteria
 
-AgentOS MVP is successful if:
+AIOS MVP is successful if:
 1. User can submit natural-language commands from UI.
 2. Router correctly picks specialist agent for common tasks.
 3. Tools execute safely with whitelist constraints.
@@ -357,6 +357,6 @@ AgentOS MVP is successful if:
 
 ## 18. Summary
 
-AgentOS is designed as a safe, explainable, and extensible multi-agent desktop automation platform. The MVP focuses on end-to-end command execution with router-based orchestration, practical desktop/browser/email draft automation, live visibility, and strong safety controls.
+AIOS is designed as a safe, explainable, and extensible multi-agent desktop automation platform. The MVP focuses on end-to-end command execution with router-based orchestration, practical desktop/browser/email draft automation, live visibility, and strong safety controls.
 
 This document is the base specification for implementation.

@@ -1,8 +1,8 @@
-﻿# AgentOS Implementation Pipeline
+# AIOS Implementation Pipeline
 
 ## 1. Purpose of This Pipeline
 
-This document defines a detailed, execution-ready implementation pipeline for building AgentOS from idea to demo-ready final-year project.
+This document defines a detailed, execution-ready implementation pipeline for building AIOS from idea to demo-ready final-year project.
 
 It translates the project vision into practical delivery phases with:
 - objectives

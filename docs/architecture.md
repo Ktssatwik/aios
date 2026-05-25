@@ -1,8 +1,8 @@
-﻿# AgentOS Architecture
+# AIOS Architecture
 
 ## 1. System Architecture
 
-AgentOS follows an agent-orchestrated, service-backed architecture:
+AIOS follows an agent-orchestrated, service-backed architecture:
 
 ```text
 +---------------------------+

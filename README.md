@@ -1,6 +1,6 @@
-﻿# AgentOS
+# AIOS
 
-AgentOS is a multi-agent desktop automation project.
+AIOS is a multi-agent desktop automation project.
 
 ## Monorepo Structure
 - `backend/` FastAPI + agents + tools + MySQL integration
